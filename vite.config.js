@@ -4,7 +4,6 @@ import { seoAssets } from './plugins/seo-assets.js'
 import { createRequire } from 'module';
 
 const require = createRequire(import.meta.url);
-
 // Vite doesn't run Vercel's /api functions, so `npm run dev` 404s on
 // /api/contact and every enquiry form shows "Something went wrong".
 // This mounts the real handler on the dev server with a Vercel-shaped
